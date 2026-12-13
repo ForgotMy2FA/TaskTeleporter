@@ -29,7 +29,7 @@ No cloud in the middle, no subscription, no drama — just a one-time rescue mis
 - Python 3.9+
 - A Microsoft account (personal accounts work fine)
 - An Apple ID with iCloud Reminders turned on
-- The lists you want to import into must already exist in Apple Reminders (exact name match, case-sensitive)
+- ❗ **The lists you want to import into must already exist in Apple Reminders (exact name match, case-sensitive)**
 
 ## 🛠 Installation
 
