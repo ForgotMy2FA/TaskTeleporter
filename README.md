@@ -105,4 +105,6 @@ Some special characters are removed so Apple Reminders accepts the text.
 If a list name does not match exactly, the tasks are placed in the first available list and marked with a note.
 Always make a backup before deleting existing items.
 
-📜 Disclaimer This tool is provided as-is. I’m not responsible if it eats your tasks, rearranges your lists, or develops a personality. Always keep a backup. You have been warned (politely).📄 License MIT — do whatever you want with it, just don’t blame me.
+📜 Disclaimer This tool is provided as-is. I’m not responsible if it eats your tasks, rearranges your lists, or develops a personality. Always keep a backup. You have been warned (politely).
+
+📄 License MIT — do whatever you want with it, just don’t blame me.
