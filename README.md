@@ -2,11 +2,11 @@
 
 > Because manually copying 600 tasks is a pain in the butt.
 
-A small, slightly stubborn Python script that beams your tasks from **Microsoft To Do** into **Apple Reminders**.  
+A small, slightly stubborn Python script that beams your tasks from **Microsoft ToDo** into **Apple Reminders**.  
 
 No cloud in the middle, no subscription, no drama — just a one-time rescue mission for your to-dos.  
 
-If you're affected by the upcoming sundown of Microsoft To Do in 2027 — maybe Apple Reminders is your new harbor.
+If you're affected by the upcoming sundown of Microsoft ToDo in 2027 — maybe Apple Reminders is your new harbor.
 
 ---
 
