@@ -1,9 +1,10 @@
 # TaskTeleporter 🚀
 
-> Because manually copying 600 tasks is a crime against humanity.
+> Because manually copying 600 tasks is a Pain in the Butt.
 
 A small, slightly stubborn Python script that beams your tasks from **Microsoft To Do** into **Apple Reminders**.  
 No cloud in the middle, no subscription, no drama — just a one-time rescue mission for your to-dos.
+If you´re affected by the upcoming sundown of Microsoft ToDo 2027 - Maybe Apple Reminders is your new harbor.
 
 ---
 
