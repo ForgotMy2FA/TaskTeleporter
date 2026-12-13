@@ -50,13 +50,21 @@ If you're affected by the upcoming sundown of Microsoft To Do in 2027 — maybe 
 
    ```powershell
    cd C:\Users\YourName\Downloads\TaskTeleporter
-Install the required packages:PowerShell pip install -r requirements.txt
-Linux (Ubuntu/Debian)
-Open a terminal.
-Make sure Python and pip are installed: Bash sudo apt update
-sudo apt install python3 python3-pip
-Navigate to the folder with the script: Bash cd ~/Downloads/TaskTeleporter
-Install the required packages: Bash pip3 install -r requirements.txt
+Install the required packages: PowerShell pip install -r requirements.txt
+
+### Linux (Ubuntu/Debian)
+1. Open a terminal.
+2. Make sure Python and pip are installed:
+3.   ```
+     Bash sudo apt update
+4. ```
+   sudo apt install python3 python3-pip
+5. Navigate to the folder with the script:
+6. ```
+   Bash cd ~/Downloads/TaskTeleporter
+7. Install the required packages:
+8. ```
+   Bash pip3 install -r requirements.txt
 
 🚀 How to use the script (step by step)
 
